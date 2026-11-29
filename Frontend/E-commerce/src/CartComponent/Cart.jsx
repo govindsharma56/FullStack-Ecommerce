@@ -10,7 +10,7 @@ const Cart = () => {
 
     }, [])
     async function getdata() {
-        let response = await axios.get('http://localhost:3000/api/add/carts', {
+        let response = await axios.get(`${import.meta.env.VITE_API_URL}/api/add/carts`, {
             withCredentials: true,
 
         });
@@ -41,7 +41,7 @@ const Cart = () => {
             paymentMethod: "COD"
         }
         try {
-            let res = await axios.post('http://localhost:3000/api/place/COD', payload, {
+            let res = await axios.post(`${import.meta.env.VITE_API_URL}/api/place/COD`, payload, {
                 withCredentials: true
             })
             if (res.status == 201) {
@@ -60,7 +60,7 @@ const Cart = () => {
             paymentMethod: "Online"
         }
         try {
-            let res = await axios.post('http://localhost:3000/api/place/Online-order', payload, {
+            let res = await axios.post(`${import.meta.env.VITE_API_URL}/api/place/Online-order`, payload, {
                 withCredentials: true
             })
             if (res.status == 201) {

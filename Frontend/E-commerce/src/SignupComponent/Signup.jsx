@@ -21,7 +21,7 @@ const Signup = () => {
     async function handleSignup(e) {
         try {
             e.preventDefault();
-            let res = await axios.post('http://localhost:3000/api/auth/sign-up', payload);
+            let res = await axios.post(`${import.meta.env.VITE_API_URL}/api/auth/sign-up`, payload);
               if(res.status===201){ 
                    toast.success('"Signup successful!"')
             navigate('/login');

@@ -15,7 +15,7 @@ const Login = () => {
     async function handleLogin(e) {
         try {
             e.preventDefault();
-            let res = await axios.post('http://localhost:3000/api/auth/login', payload,{
+            let res = await axios.post(`${import.meta.env.VITE_API_URL}/api/auth/login`, payload,{
                               withCredentials:true,
                         });
             // let response = res.data;

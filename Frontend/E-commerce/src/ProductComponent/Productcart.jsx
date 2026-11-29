@@ -21,7 +21,7 @@ const Productcard = ({ category }) => {
   ]
    let filterdata=[];
   let getdata = async () => {
-    let response = await fetch('http://localhost:3000/api/getProduct');
+    let response = await fetch(`${import.meta.env.VITE_API_URL}/api/getProduct`);
     let data = await response.json();
     setProducts(data.data);
     setFilterdata(data.data);
@@ -66,7 +66,7 @@ const Productcard = ({ category }) => {
                   const { _id} = product;
                   console.log(_id);
                   let payload={productId:_id}
-                      let res=await axios.post('http://localhost:3000/api/add/cart',payload,
+                      let res=await axios.post(`${import.meta.env.VITE_API_URL}/api/add/cart`,payload,
                         {
                               withCredentials:true,
                         })
@@ -77,9 +77,7 @@ const Productcard = ({ category }) => {
                             toast.success('product added to cart')
                         }
                         console.log(res.data.message);
-                        getcartdata();
-                         
-                      
+                        getcartdata();      
              } catch (error) {
                      if(error?.response?.status === 401){
                           navigate('/login');
@@ -87,7 +85,7 @@ const Productcard = ({ category }) => {
                  }      
      }
         async function getcartdata() {
-          let response = await axios.get('http://localhost:3000/api/add/carts', {
+          let response = await axios.get(`${import.meta.env.VITE_API_URL}/api/add/carts`, {
             withCredentials: true,
       
           });
