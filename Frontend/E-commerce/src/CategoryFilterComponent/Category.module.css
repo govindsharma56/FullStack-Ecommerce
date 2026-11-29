@@ -1,0 +1,33 @@
+.filterContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px; /* Buttons ke beech ka space */
+  padding: 20px;
+  flex-wrap: wrap; /* Agar screen choti ho toh buttons niche aa jayein */
+  background-color: #ffffff;
+}
+
+.filterBtn {
+  background-color: #f1f3f6;
+  color: #333;
+  border: 1px solid #eaeaea;
+  padding: 8px 20px;
+  border-radius: 20px; /* Pill shape */
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filterBtn:hover {
+  background-color: #e5e7eb;
+  border-color: #d1d5db;
+}
+
+/* Jab button active ho (selected ho) tab ka style */
+.filterBtn.active {
+  background-color: #4a90e2;
+  color: white;
+  border-color: #4a90e2;
+}

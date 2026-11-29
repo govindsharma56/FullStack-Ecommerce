@@ -1,0 +1,144 @@
+.cartContainer {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.cartContainer h1 {
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.cartLayout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+.cartProducts {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cartCard {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    background: white;
+}
+
+.productImage {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.productDetails {
+    flex: 1;
+}
+
+.productDetails h3 {
+    margin: 5px 0 10px;
+}
+
+.productDetails p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.quantity button {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.quantity button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.removeBtn {
+    border: none;
+    background: none;
+    color: #e53935;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.orderSummary {
+    padding: 25px;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    height: fit-content;
+}
+
+.orderSummary h2 {
+    margin-bottom: 25px;
+}
+
+.summaryRow,
+.total {
+    display: flex;
+    justify-content: space-between;
+    margin: 18px 0;
+}
+
+.total {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.checkoutBtn {
+    width: 100%;
+    padding: 14px;
+    background: #222;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+.checkoutBtn:hover {
+    background: #444;
+}
+
+.emptyCart {
+    text-align: center;
+    margin: 100px auto;
+}
+
+.emptyCart p {
+    color: #777;
+}
+
+@media (max-width: 768px) {
+    .cartLayout {
+        grid-template-columns: 1fr;
+    }
+
+    .cartCard {
+        flex-direction: column;
+    }
+
+    .productImage {
+        width: 100%;
+        height: 180px;
+    }
+}

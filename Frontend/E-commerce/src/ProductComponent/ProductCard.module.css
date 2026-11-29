@@ -1,0 +1,87 @@
+.cards{
+    padding: 1%;
+    display: flex;
+  flex-wrap: wrap;
+  gap:40px;
+  padding-left: 3%;
+}
+.card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #eaeaea;
+  overflow: hidden;
+  width: 250px;
+  transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 200px;
+  background-color: #f9f9f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.details {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.title {
+  font-size: 15px;
+  color: #333;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.priceContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: 700;
+  color: #222;
+}
+
+.mrp {
+  font-size: 13px;
+  color: #888;
+  text-decoration: line-through;
+}
+
+.cartBtn {
+  margin-top: 5px;
+  background-color: #f1f3f6;
+  color: #333;
+  border: 1px solid #d1d5db;
+  padding: 8px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cartBtn:hover {
+  background-color: #e5e7eb;
+  border-color: #9ca3af;
+}
