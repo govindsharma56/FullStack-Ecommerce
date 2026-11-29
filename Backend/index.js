@@ -11,7 +11,7 @@ import cookieParser from "cookie-parser";
 let app=express();
 connectDB();
 app.use(cors({
-      origin:'http://localhost:5173',credentials:true
+      origin:['http://localhost:5173',"https://melodic-choux-1c03c7.netlify.app"],credentials:true
    }
 )); 
 app.use(cookieParser());
