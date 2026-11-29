@@ -1,5 +1,5 @@
 import express from 'express'
-import { CashOnDelivery,OnlineOrder} from '../../Controller/OrderController/OrderController.js';
+import { CashOnDelivery,OnlineOrder} from '../../Controller/OrderController/orderController.js';
 import authMiddlware from '../../middleware/authMiddleware.js';
 let router=express.Router();
 router.post('/COD',authMiddlware,CashOnDelivery)
