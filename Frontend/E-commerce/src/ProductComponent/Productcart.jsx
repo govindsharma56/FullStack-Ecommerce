@@ -64,7 +64,7 @@ const Productcard = ({ category }) => {
      async function handlecart(product){
                  try {
                   const { _id} = product;
-                  console.log(_id);
+                  // console.log(_id);
                   let payload={productId:_id}
                       let res=await axios.post(`${import.meta.env.VITE_API_URL}/api/add/cart`,payload,
                         {

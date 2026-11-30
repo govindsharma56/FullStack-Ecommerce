@@ -4,7 +4,7 @@ import axios from 'axios'
 import { toast } from 'react-toastify';
 const Cart = () => {
     let [cart, setCart] = useState([]);
-    console.log("Razorpay Key:", import.meta.env.VITE_RAZORPAY_KEY_ID);
+    // console.log("Razorpay Key:", import.meta.env.VITE_RAZORPAY_KEY_ID);
     useEffect(() => {
         getdata();
 

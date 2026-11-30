@@ -6,7 +6,7 @@ import jwt from 'jsonwebtoken'
 
 export const signup=async(req,res)=>{
      let{name,email,phoneNumber,password,Address}=req.body;
-     console.log("REQUEST BODY:", req.body);
+    //  console.log("REQUEST BODY:", req.body);
       let schema=joi.object({
         name:joi.string().max(50).min(2).required(),
         email:joi.string().email().lowercase().trim().required(),
