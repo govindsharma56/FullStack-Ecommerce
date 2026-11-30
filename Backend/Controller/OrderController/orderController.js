@@ -2,7 +2,7 @@ import mongoose from "mongoose";
 import Order from '../../models/OrderModel.js'
 import User from '../../models/userModel.js'
 import AddCart from '../../models/AddCartModel.js'
-import transporter from "../../config/nodemailer.js";
+// import transporter from "../../config/nodemailer.js";
 import razorpay from "../../config/razorpay.js"
 export const CashOnDelivery = async (req, res) => {
     try {
@@ -20,17 +20,17 @@ export const CashOnDelivery = async (req, res) => {
         })
         let result = await AddCart.deleteMany({ userId });
         console.log(result)
-        await transporter.sendMail({
-            from: process.env.EMAIL_USER,
-            to: email,
-            subject: "Order Confirmation",
-            html: `
-                <h2>Hello ${user.name}</h2>
-                <p>Your order has been placed successfully!</p>
-                <h3>Total Amount: ₹${totalPrice}</h3>
-                <p>Payment Method: ${paymentMethod}</p>
-            `
-        });
+        // await transporter.sendMail({
+        //     from: process.env.EMAIL_USER,
+        //     to: email,
+        //     subject: "Order Confirmation",
+        //     html: `
+        //         <h2>Hello ${user.name}</h2>
+        //         <p>Your order has been placed successfully!</p>
+        //         <h3>Total Amount: ₹${totalPrice}</h3>
+        //         <p>Payment Method: ${paymentMethod}</p>
+        //     `
+        // });
 
         return res.status(201).json({ order: orderPlaced })
     } catch (error) {
